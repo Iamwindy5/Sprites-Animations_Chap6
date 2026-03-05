@@ -1,0 +1,1581 @@
+fileFormatVersion: 2
+guid: 0500de9e58686ce4c9b5563ebabf0272
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 239
+        width: 86
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: 32}
+        - {x: -43, y: 5}
+        - {x: -43, y: -19}
+        - {x: -19, y: -32}
+        - {x: 16, y: -32}
+        - {x: 43, y: -15}
+        - {x: 43, y: 32}
+      - - {x: 29, y: 12}
+        - {x: 27, y: 10}
+        - {x: 27, y: 3}
+        - {x: 29, y: -3}
+        - {x: 43, y: -3}
+        - {x: 43, y: 9}
+        - {x: 38, y: 12}
+      - - {x: -35, y: 19}
+        - {x: -27, y: 14}
+        - {x: -17, y: 14}
+        - {x: -17, y: 17}
+        - {x: -22, y: 25}
+        - {x: -35, y: 25}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e42d272f8e4eb4344a455eafe228e8f8
+      internalID: 350420628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 293
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54d0635a46f4f1744838a95985227ffc
+      internalID: 1693430585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 196
+        width: 161
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56.5, y: 72.5}
+        - {x: -80.5, y: 45.5}
+        - {x: -80.5, y: -22.5}
+        - {x: -31.5, y: -72.5}
+        - {x: 13.5, y: -72.5}
+        - {x: 80.5, y: -37.5}
+        - {x: 80.5, y: 72.5}
+      - - {x: 12.5, y: -38.5}
+        - {x: 11.5, y: -40.5}
+        - {x: 11.5, y: -45.5}
+        - {x: 21.5, y: -59.5}
+        - {x: 25.5, y: -59.5}
+        - {x: 27.5, y: -58.5}
+        - {x: 27.5, y: -50.5}
+        - {x: 17.5, y: -38.5}
+      - - {x: 5.5, y: -39.5}
+        - {x: 2.5, y: -45.5}
+        - {x: 2.5, y: -54.5}
+        - {x: 10.5, y: -54.5}
+        - {x: 11.5, y: -46.5}
+        - {x: 11.5, y: -41.5}
+        - {x: 8.5, y: -39.5}
+      - - {x: -55.5, y: -25.5}
+        - {x: -61.5, y: -27.5}
+        - {x: -64.5, y: -34.5}
+        - {x: -64.5, y: -40.5}
+        - {x: -61.5, y: -40.5}
+        - {x: -52.5, y: -37.5}
+        - {x: -48.5, y: -32.5}
+        - {x: -48.5, y: -27.5}
+        - {x: -49.5, y: -25.5}
+      - - {x: -52.5, y: 28.5}
+        - {x: -64.5, y: 28.5}
+        - {x: -66.5, y: 24.5}
+        - {x: -66.5, y: 15.5}
+        - {x: -65.5, y: 13.5}
+        - {x: -59.5, y: 13.5}
+        - {x: -54.5, y: 14.5}
+        - {x: -48.5, y: 18.5}
+        - {x: -48.5, y: 27.5}
+      - - {x: 2.5, y: 60.5}
+        - {x: -0.5, y: 57.5}
+        - {x: -0.5, y: 50.5}
+        - {x: 2.5, y: 47.5}
+        - {x: 5.5, y: 48.5}
+        - {x: 6.5, y: 51.5}
+        - {x: 6.5, y: 57.5}
+        - {x: 5.5, y: 60.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7560384f0a673b49a2eb8e11ad6dd0e
+      internalID: 324978641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 202
+        width: 166
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 71, y: 62.5}
+        - {x: 53, y: 72.5}
+        - {x: -33, y: 72.5}
+        - {x: -55, y: 61.5}
+        - {x: -52, y: 45.5}
+        - {x: -42, y: 34.5}
+        - {x: -41, y: 31.5}
+        - {x: -41, y: 33.5}
+        - {x: -45, y: 35.5}
+        - {x: -59, y: 40.5}
+        - {x: -80, y: 16.5}
+        - {x: -83, y: 6.5}
+        - {x: -83, y: 0.5}
+        - {x: -80, y: -1.5}
+        - {x: -65, y: -0.5}
+        - {x: -53, y: 6.5}
+        - {x: -60, y: -3.5}
+        - {x: -83, y: -4.5}
+        - {x: -83, y: -12.5}
+        - {x: -82, y: -12.5}
+        - {x: -64, y: -48.5}
+        - {x: -33, y: -58.5}
+        - {x: -32, y: -49.5}
+        - {x: -32, y: -45.5}
+        - {x: -36, y: -40.5}
+        - {x: -37, y: -40.5}
+        - {x: -40, y: -37.5}
+        - {x: -45, y: -37.5}
+        - {x: -46, y: -33.5}
+        - {x: -41, y: -37.5}
+        - {x: -37, y: -38.5}
+        - {x: -33, y: -42.5}
+        - {x: -32, y: -45.5}
+        - {x: -28, y: -53.5}
+        - {x: -37, y: -63.5}
+        - {x: -37, y: -69.5}
+        - {x: -32, y: -72.5}
+        - {x: 61, y: -72.5}
+        - {x: 83, y: -55.5}
+        - {x: 83, y: 12.5}
+      - - {x: 43, y: -48.5}
+        - {x: 43, y: -57.5}
+        - {x: 45, y: -64.5}
+        - {x: 52, y: -66.5}
+        - {x: 56, y: -66.5}
+        - {x: 57, y: -64.5}
+        - {x: 57, y: -59.5}
+        - {x: 51, y: -48.5}
+      - - {x: 61, y: -46.5}
+        - {x: 54, y: -46.5}
+        - {x: 52, y: -47.5}
+        - {x: 52, y: -50.5}
+        - {x: 58, y: -56.5}
+        - {x: 61, y: -56.5}
+        - {x: 63, y: -54.5}
+        - {x: 63, y: -49.5}
+      - - {x: 11, y: -52.5}
+        - {x: 13, y: -52.5}
+        - {x: 16, y: -54.5}
+        - {x: 19, y: -53.5}
+        - {x: 9, y: -54.5}
+        - {x: 10, y: -54.5}
+      - - {x: 62, y: -0.5}
+        - {x: 61, y: 0.5}
+        - {x: 62, y: -0.5}
+        - {x: 59, y: -3.5}
+        - {x: 60, y: -3.5}
+      - - {x: -5, y: 70.5}
+        - {x: -7, y: 68.5}
+        - {x: -6, y: 55.5}
+        - {x: -3, y: 54.5}
+        - {x: 1, y: 54.5}
+        - {x: 1, y: 67.5}
+        - {x: 0, y: 70.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13054390077c5be41b249914ed6db12a
+      internalID: -293269530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 291
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9dcc93798c56a4987d5360f41b408b
+      internalID: 1050573556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 207
+        width: 130
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -65, y: 38}
+        - {x: -65, y: -54}
+        - {x: -60, y: -61}
+        - {x: 47, y: -61}
+        - {x: 65, y: -55}
+        - {x: 65, y: 60}
+        - {x: 64, y: 61}
+        - {x: -42, y: 61}
+        - {x: -64, y: 47}
+      - - {x: 24, y: -50}
+        - {x: 23, y: -52}
+        - {x: 23, y: -58}
+        - {x: 26, y: -61}
+        - {x: 32, y: -61}
+        - {x: 32, y: -54}
+        - {x: 28, y: -50}
+      - - {x: 17, y: -45}
+        - {x: 11, y: -39}
+        - {x: 10, y: -35}
+        - {x: 7, y: -31}
+        - {x: 11, y: -31}
+        - {x: 12, y: -30}
+        - {x: 18, y: -30}
+        - {x: 21, y: -29}
+        - {x: 28, y: -21}
+        - {x: 28, y: -32}
+        - {x: 25, y: -32}
+        - {x: 22, y: -33}
+        - {x: 19, y: -36}
+        - {x: 17, y: -41}
+        - {x: 17, y: -44}
+        - {x: 19, y: -46}
+        - {x: 19, y: -45}
+      - - {x: -20, y: -31}
+        - {x: -20, y: -27}
+        - {x: -21, y: -27}
+        - {x: -15, y: -32}
+        - {x: -17, y: -32}
+        - {x: -18, y: -31}
+      - - {x: -36, y: 3}
+        - {x: -38, y: 6}
+        - {x: -38, y: 11}
+        - {x: -40, y: 16}
+        - {x: -44, y: 19}
+        - {x: -44, y: 18}
+        - {x: -39, y: 22}
+        - {x: -38, y: 25}
+        - {x: -27, y: 25}
+        - {x: -29, y: 23}
+        - {x: -35, y: 16}
+        - {x: -35, y: 14}
+        - {x: -36, y: 13}
+        - {x: -36, y: 2}
+        - {x: -35, y: 0}
+        - {x: -36, y: 1}
+      - - {x: 37, y: 7}
+        - {x: 36, y: 14}
+        - {x: 38, y: 14}
+        - {x: 39, y: 15}
+        - {x: 35, y: 11}
+        - {x: 35, y: 9}
+        - {x: 37, y: 7}
+        - {x: 36, y: 5}
+        - {x: 38, y: 3}
+        - {x: 39, y: 3}
+      - - {x: 14, y: 11}
+        - {x: 12, y: 12}
+        - {x: 15, y: 7}
+      - - {x: -62, y: 29}
+        - {x: -65, y: 29}
+        - {x: -65, y: 22}
+        - {x: -64, y: 21}
+        - {x: -60, y: 21}
+        - {x: -58, y: 23}
+        - {x: -58, y: 26}
+      - - {x: 24, y: 30}
+        - {x: 19, y: 30}
+        - {x: 14, y: 35}
+        - {x: 13, y: 34}
+        - {x: 16, y: 31}
+        - {x: 19, y: 31}
+        - {x: 24, y: 36}
+        - {x: 24, y: 37}
+        - {x: 26, y: 40}
+        - {x: 27, y: 40}
+        - {x: 30, y: 43}
+        - {x: 29, y: 42}
+        - {x: 29, y: 39}
+        - {x: 31, y: 37}
+        - {x: 30, y: 36}
+        - {x: 30, y: 29}
+        - {x: 29, y: 26}
+        - {x: 29, y: 27}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9951ab8fc2f9a6a459d4c1f42558652e
+      internalID: 1919268882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 270
+        width: 18
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f861fda790b0a8141b74cc8e19a6060b
+      internalID: -285432762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 77
+        width: 67
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 33.5, y: 43}
+        - {x: -17.5, y: 43}
+        - {x: -33.5, y: 22}
+        - {x: -33.5, y: -43}
+        - {x: -10.5, y: -43}
+        - {x: -3.5, y: -34}
+        - {x: 32.5, y: 18}
+        - {x: 33.5, y: 21}
+      - - {x: 23.5, y: 16}
+        - {x: -3.5, y: 8}
+        - {x: -3.5, y: -35}
+        - {x: 6.5, y: -43}
+        - {x: 33.5, y: -43}
+        - {x: 33.5, y: 16}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 448780d040c1fab4f9edcf1abb102f4b
+      internalID: -1675632296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 98
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -19, y: 4}
+        - {x: -28, y: 4}
+        - {x: -28, y: -25}
+        - {x: -27, y: -29}
+        - {x: -23, y: -32}
+        - {x: -5, y: -32}
+        - {x: -5, y: -11}
+        - {x: -12, y: -2}
+      - - {x: -28, y: 32}
+        - {x: -28, y: 14}
+        - {x: 9, y: -32}
+        - {x: 28, y: -32}
+        - {x: 28, y: 8}
+        - {x: 25, y: 23}
+        - {x: 2, y: 32}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff5dcdc56b9c7824a8d596d574c6c337
+      internalID: -537737144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9901a8f37544a9e47be00f18f50d988b
+      internalID: 1592088166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 134
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8319b35487c94814a9243d3df54904f3
+      internalID: -1896713939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 140
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef13634454bd36439300429419e8f68
+      internalID: -1329383508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 142
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdb5259ec8c6c5d459919b1baa25c39c
+      internalID: 1919105956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 139
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b7b305e9d4575459e366b5728c2a08
+      internalID: -1045681530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 139
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bebd28b0ba0f147a01aed6034bf7dc
+      internalID: -297440713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 96
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bb0b3fe8bc45b84fa8df67b3a180266
+      internalID: 164984644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 113
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a592c671634903248b708fe52d0d916e
+      internalID: 1183784494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 124
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d1479f0504ebe447b39b1ffcc595f75
+      internalID: -979183746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 116
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a07a56eefd37014fb76a2b82c0a6f41
+      internalID: -1416720814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 116
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6fa7b11ece059444a508dfb2cabf37b
+      internalID: -1105342453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 133
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a590080573f21040b40462d4b3e6030
+      internalID: -99781225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 131
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a8ab5e0945ead4a9a4199a1ae78b77
+      internalID: 2116939660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 116
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cd5adbf84624334cb537b228cc93520
+      internalID: 1899971980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 109
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5308f83833fd0424b83d6c3e24c1ec6e
+      internalID: 1929465759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 65
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e34e0a20e4ea294dace3bd70cd6a6c2
+      internalID: 791513504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 109
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb380945d267e445899a1d05a94cca3
+      internalID: -981652247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 115
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da5eec5d02a5a7e4283adc7b0f7d8c5f
+      internalID: -1641518309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 74
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6198e1e7e2526d64c9a56ba959726002
+      internalID: 2128807017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 58
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8be26019f7ac6943aab69fe8456bb26
+      internalID: 971405535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 93
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e518e7fb3924cd44b6cb8d99dc26a07
+      internalID: -723076686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 89
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa19810dce4d9d044bce067c734a7efc
+      internalID: 143605357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 93
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10050bc064d35444499ecf3355924881
+      internalID: 778111306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 94
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80fdbb292aab6d84a970a20f8d290047
+      internalID: -1199729376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 92
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbab1b20a378ebc40a29f0db61593387
+      internalID: 599787024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 86
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea253a5bf455eb41bc0ddc8ddb95138
+      internalID: 2044330086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 86
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef76c274503f6640b2df6671052a668
+      internalID: -1515264872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 70
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a403d76177e2d2f4ba8865b7e1ab077f
+      internalID: -334016948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 82
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64244efd268bb44eba8c9ca09b8b8be
+      internalID: -1359287560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 81
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf58c1889ec1ed45b019805e40d083a
+      internalID: -1238411201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 57
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1bb073e63ff84148932555943c0b9f1
+      internalID: -1398642671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 76
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7320c3728da76b7469f944b9518e0e1b
+      internalID: 1294462328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef5ee92b57907f40ad27e8f5123547d
+      internalID: 2114421709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 64
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b292afe6044f94da30dc159c012ca1
+      internalID: 737647273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 67
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baa4430819dc3a84ba3a727e2dd5dcd5
+      internalID: 1401889531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 63
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20dba64d0a05f74b9a529f751ab6af6
+      internalID: 429661628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 48
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -27, y: 13.5}
+        - {x: -27, y: -5.5}
+        - {x: -15, y: -13.5}
+        - {x: 27, y: -13.5}
+        - {x: 27, y: 12.5}
+        - {x: 25, y: 13.5}
+      - - {x: 7, y: 13.5}
+        - {x: 8, y: 10.5}
+        - {x: 13, y: 10.5}
+        - {x: 15, y: 12.5}
+        - {x: 15, y: 13.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d108c775652b9184289cf88da21f3b65
+      internalID: -1161889337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 49
+        width: 44
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfad19f0436401644b96dfbe0223ac14
+      internalID: 285085407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 62
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbda2e3fe5fd35540bd25bd4dd1d2134
+      internalID: 1781111096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 53
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1543cc05d3c04a459f91f4e8b5ef827
+      internalID: -510222642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 64
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a229fbab9f609f4cb8666027d70ba60
+      internalID: 1565221656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 48
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9c4a4f015179e4b911db4ce2eea512
+      internalID: -1465526407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 51
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10139cafce9a05640915ab5d026e0918
+      internalID: 1369308793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 55
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7466a4e71efd04e4ebcf8bb34bcf95e0
+      internalID: 1329351720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_0: 350420628
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_1: 1693430585
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_10: -1896713939
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_11: -1329383508
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_12: 1919105956
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_13: -1045681530
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_14: -297440713
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_15: 164984644
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_16: 1183784494
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_17: -979183746
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_18: -1416720814
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_19: -1105342453
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_2: 324978641
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_20: -99781225
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_21: 2116939660
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_22: 1899971980
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_23: 1929465759
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_24: 791513504
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_25: -981652247
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_26: -1641518309
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_27: 2128807017
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_28: 971405535
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_29: -723076686
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_3: -293269530
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_30: 143605357
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_31: 778111306
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_32: -1199729376
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_33: 599787024
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_34: 2044330086
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_35: -1515264872
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_36: -334016948
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_37: -1359287560
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_38: -1238411201
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_39: -1398642671
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_4: 1050573556
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_40: 1294462328
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_41: 2114421709
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_42: 737647273
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_43: 1401889531
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_44: 429661628
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_45: -1161889337
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_46: 285085407
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_47: 1781111096
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_48: -510222642
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_49: 1565221656
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_5: 1919268882
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_50: -1465526407
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_51: 1369308793
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_52: 1329351720
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_6: -285432762
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_7: -1675632296
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_8: -537737144
+      explosion-animation-cartoon-bomb-exploding-effect-with-smoke-and-particles-fire-blast-frames-comic-boom-sprite-sheet-for-games-set-vector-removebg-preview_9: 1592088166
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
